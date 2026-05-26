@@ -1,0 +1,14 @@
+[project]
+name = "nlp-course-package"
+version = "1.0.0"
+description = "Course package for introductory Natural Language Processing examples and practice."
+requires-python = ">=3.9"
+dependencies = [
+    "numpy",
+    "pandas",
+    "scikit-learn",
+    "matplotlib"
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
